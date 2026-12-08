@@ -16,11 +16,11 @@ for<br>
 
 ## Introduction
 
-* This datasheet is meant to document the process of the temperature sensing portion and displaying of information of Project P.A.M.F's plant moniter.
+* This datasheet is meant to document the process of the temperature sensing portion of Project P.A.M.F's plant moniter.
 
 ### Project Summary
-* The temperature sensor is a part of this project to detect how hot or cold the area around the plant moniter is. This information will be used for display and will also be sent to a seperate board that will be able to activate or deactivate a motor with a fan attached. This allows the user to moniter the temperature and other information such as light level and moisture that is sent from other boards.
-* This sensor works by taking the temperature with two internal crystal oscillators, one with a low temperature coeffecient and one with a high temperature coeffecient. The difference is then taken and converted from analog to digital internally and the temperature is given through the one information pin.
+* The thermistor is a part of the project to detect how hot or cold the area around the moniter is. This information will be sent to the other portion of the project that will be able to activate or deactivate a motor with a blind attached. 
+
 * For more information about the entire project, please click [here](https://asu-egr304-2026-f.github.io/ASU-EGR304-2026-F-205.github.io/).
 
 ### My Contribution
@@ -36,3 +36,7 @@ for<br>
 * To review the details of the wiring diagram, you can review it in the [Schematic](https://century248.github.io/Century248_EGR304_F26.github.io/04-Schematic/schematic/) section of the datasheet.
 
 * To review the details of the power analysis, you can review it in the [Power Budget](https://century248.github.io/Century248_EGR304_F26.github.io/05-Power-Budget/Power-Budget/) section of the datasheet.
+
+* To view how I could improve upon my current design, refer to the [HardwareV2](https://century248.github.io/Century248_EGR304_F26.github.io/07-HardwareV2/HardwareV2/) section of the datasheet.
+
+* To view any resources not stated elsewhere, refer to the [Resources](https://century248.github.io/Century248_EGR304_F26.github.io/08-Resources/Resources/) section of the datasheet.
