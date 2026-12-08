@@ -7,7 +7,7 @@ tags:
 <center>
 <font size= "6">Troy Owen's Datasheet</font><br>
 as part of<br>
-<font size= "8"> Project B.A.M.F</font><br>
+<font size= "8"> Project P.A.M.F</font><br>
 for<br>
 <font size= "5"> Team 205 </font><br>
 
@@ -16,7 +16,7 @@ for<br>
 
 ## Introduction
 
-* This datasheet is meant to document the process of the temperature sensing portion and displaying of information of Project B.A.M.F's plant moniter.
+* This datasheet is meant to document the process of the temperature sensing portion and displaying of information of Project P.A.M.F's plant moniter.
 
 ### Project Summary
 * The temperature sensor is a part of this project to detect how hot or cold the area around the plant moniter is. This information will be used for display and will also be sent to a seperate board that will be able to activate or deactivate a motor with a fan attached. This allows the user to moniter the temperature and other information such as light level and moisture that is sent from other boards.

@@ -40,47 +40,7 @@ title: Component Selection Example
 | 2. Very low power consumption. | 2. Requires temperature conversion calculations. |
 | 3. Simple analog output. | 3. Sensitive to electrical noise. |
 
-Choice: DS18B20
-
-### Display
-
-1  LS013B7DH03 
-
-* $12.39/each
-
-* [LS013B7DH03](https://www.digikey.com/en/products/detail/texas-instruments/LMT86LPM/6572117)
-
-| Pros | Cons |
-|---|---|
-| 1. Extremely low power consumption. | 1. Monochrome display. |
-| 2. 128 × 128 resolution. | 2. Requires specialized FPC connection. |
-| 3. Good outdoor visibility. | 3. Limited visibility in darkness without backlighting. |
- 
-2  NHD-C12832A1Z-FSW-FBW-3V3 
-
-* $10.95/each
-
-* [NHD-C12832A1Z-FSW-FBW-3V3](https://www.digikey.com/en/products/detail/newhaven-display-intl/NHD-C12832A1Z-FSW-FBW-3V3/2059236)
-
-| Pros | Cons |
-|---|---|
-| 1. Low power consumption. | 1. Limited 128 × 32 resolution. |
-| 2. SPI communication. | 2. Small viewing area. |
-| 3. Transflective screen for visibility in different lighting. | 3. Requires external backlight power. |
-
-3  MDOB128064V2V-WI 
-
-* $12.30/each
-
-* [MDOB128064V2V-WI](https://www.digikey.com/en/products/detail/midas-displays/MDOB128064V2V-WI/20841734)
-
-| Pros | Cons |
-|---|---|
-| 1. High contrast OLED display. | 1. Higher power consumption than memory LCD. |
-| 2. 128 × 64 resolution. | 2. Potential OLED burn-in. |
-| 3. Simple I2C communication. | 3. More expensive than basic LCD displays. |
-
-Choice: MDOB128064V2V-WI 
+Choice: Thermistor
 
 ### Power Regulation
 
